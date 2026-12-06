@@ -58,11 +58,11 @@
 ### ✍️ latest on medium
 
 <!-- BLOG-POST-LIST:START -->
+- [Claude Code Now Forgets at 400K Tokens. That’s the Feature.](https://medium.com/@laibashakil/claude-code-autocompact-400k-context-5e82a69280ee?source=rss-9ebbaf021527------2)
 - [Claude Sonnet 4.5 Retires Today. Your Prompts Don’t Know That Yet.](https://medium.com/@laibashakil/claude-sonnet-4-5-retirement-model-migration-e5e4b9b8f2ee?source=rss-9ebbaf021527------2)
 - [Code Mode Isn’t About Saving Tokens. It’s About What Claude Stops Reading.](https://medium.com/@laibashakil/claude-code-code-mode-b1346785ccd6?source=rss-9ebbaf021527------2)
 - [“Don’t Ask Again” Isn’t a Preference. It’s a File.](https://medium.com/@laibashakil/claude-code-dont-ask-again-secrets-github-b16e3d71fbe6?source=rss-9ebbaf021527------2)
 - [Writing Code Was Never the Bottleneck](https://medium.com/@laibashakil/ai-coding-agents-more-code-not-more-software-9266e84a50f3?source=rss-9ebbaf021527------2)
-- [Claude Code’s Game-Clone Ban Isn’t the Story. The Missing Changelog Is.](https://medium.com/@laibashakil/claude-codes-game-clone-ban-isn-t-the-story-the-missing-changelog-is-da29097c56e8?source=rss-9ebbaf021527------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
